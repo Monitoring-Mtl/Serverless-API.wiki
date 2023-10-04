@@ -33,7 +33,7 @@ _Pour les détails concernants les technlogies et les outils utilisés par le pr
 ## Sommaires des travaux réalisés et recommandations
 
 1. Sommaire des travaux réalisés
-* ⏰ [Milestone 1](https://github.com/Monitoring-Mtl/Serverless-API/milestone/1)
+* ⏰ [Milestone 1](https://github.com/Monitoring-Mtl/Serverless-API/milestone/1?closed=1)
 
 2. Recommandations
 
