@@ -5,9 +5,9 @@ La problématique et le contexte demeurent inchangés par rapport au document in
 
 ## Objectifs du projet
 
-Pour des informations détaillés des objectifs du projet ainsi que des informations sur la structure de se dernier, voir 👍 
+Pour des informations détaillés des objectifs du projet ainsi que des informations sur la structure de se dernier, voir :  
 
-* [ReadMe](https://github.com/Monitoring-Mtl/Serverless-API#readme)
+* 📜 [ReadMe](https://github.com/Monitoring-Mtl/Serverless-API#readme)
 
 ## Méthodologie
 
@@ -15,25 +15,25 @@ Pour des informations détaillés des objectifs du projet ainsi que des informat
 
 _Cette section réfère à notre tableau KanBan ainsi que notre backlog_
 
-* [KanBan](https://github.com/orgs/Monitoring-Mtl/projects/1/views/1)
-* [Backlog](https://github.com/orgs/Monitoring-Mtl/projects/1/views/2)
+* 📋 [KanBan](https://github.com/orgs/Monitoring-Mtl/projects/1/views/1)
+* 📖 [Backlog](https://github.com/orgs/Monitoring-Mtl/projects/1/views/2)
 
 ### Sprints
 
 _pour voir les dates des échéances prévues pour les sprints, voir_
 
-* [Milestones](https://github.com/Monitoring-Mtl/Serverless-API/milestones)
+* 📍 [Milestones](https://github.com/Monitoring-Mtl/Serverless-API/milestones)
 
 ### Techniques et Outils 
 
 _Pour les détails concernants les technlogies et les outils utilisés par le projet, voir_
 
-* [Les Outils](https://github.com/Monitoring-Mtl/Serverless-API#construit-avec)
+* 🧰 [Les Outils](https://github.com/Monitoring-Mtl/Serverless-API#construit-avec)
 
 ## Sommaires des travaux réalisés et recommandations
 
 1. Sommaire des travaux réalisés
-* [Milestone 1](https://github.com/Monitoring-Mtl/Serverless-API/milestone/1)
+* ⏰ [Milestone 1](https://github.com/Monitoring-Mtl/Serverless-API/milestone/1)
 
 2. Recommandations
 
