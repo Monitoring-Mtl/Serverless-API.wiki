@@ -13,7 +13,7 @@ Pour des informations détaillés des objectifs du projet ainsi que des informat
 
 ### Scrum - Agile
 
-_cette section réfère à notre tableau KanBan ainsi que notre backlog_
+_Cette section réfère à notre tableau KanBan ainsi que notre backlog_
 
 * [KanBan](https://github.com/orgs/Monitoring-Mtl/projects/1/views/1)
 * [Backlog](https://github.com/orgs/Monitoring-Mtl/projects/1/views/2)
@@ -26,7 +26,7 @@ _pour voir les dates des échéances prévues pour les sprints, voir_
 
 ### Techniques et Outils 
 
-_pour les détails concernants les technlogies et les outils utilisés par le projet, voir_
+_Pour les détails concernants les technlogies et les outils utilisés par le projet, voir_
 
 * [Les Outils](https://github.com/Monitoring-Mtl/Serverless-API#construit-avec)
 
@@ -39,7 +39,7 @@ _pour les détails concernants les technlogies et les outils utilisés par le pr
 
 ## Livrables et planifications
 
-_voici la liste des livrables prévues et ce qui à été complété à ce jour_
+_Voici la liste des livrables prévues et ce qui à été complété à ce jour_
 
 - [x] Plan de projet
 - [ ] Rapport final
