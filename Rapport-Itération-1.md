@@ -18,6 +18,12 @@ _cette section réfère à notre tableau KanBan ainsi que notre backlog_
 * [KanBan](https://github.com/orgs/Monitoring-Mtl/projects/1/views/1)
 * [Backlog](https://github.com/orgs/Monitoring-Mtl/projects/1/views/2)
 
+### Sprints
+
+_pour voir les dates des échéances prévues pour les sprints, voir_
+
+* [Milestones](https://github.com/Monitoring-Mtl/Serverless-API/milestones)
+
 ## Sommaires des travaux réalisés et recommandations
 
 1. Sommaire des travaux réalisés
