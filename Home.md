@@ -2,7 +2,7 @@
 
 ## Rapport d'itération
 
-* [Itération 1](Rapport Iteration 1)
-* [Itération 2](Rapport Iteration 2)
-* [Itération 3](Rapport Iteration 3)
-* [Itération 4](Rapport Iteration 4)
+* [Itération 1](Rapport Itération 1)
+* [Itération 2](Rapport Itération 2)
+* [Itération 3](Rapport Itération 3)
+* [Itération 4](Rapport Itération 4)
