@@ -1,4 +1,3 @@
-# Rapport Itération 1 - Projet Monitoring MTL - Équipe Backend
 
 ***
 
