@@ -1,6 +1,6 @@
 
 ## Problématique et contexte
-aksjdhaksjdh
+
 Dans le cadre de cette première itération, 
 
 ## Objectifs du projet
