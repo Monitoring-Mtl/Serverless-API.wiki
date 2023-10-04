@@ -39,6 +39,8 @@ _pour les détails concernants les technlogies et les outils utilisés par le pr
 
 ## Livrables et planifications
 
+_voici la liste des livrables prévues et ce qui à été complété à ce jour_
+
 - [x] Plan de projet
 - [ ] Rapport final
 - [x] Code Source
