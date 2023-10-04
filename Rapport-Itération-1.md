@@ -1,9 +1,5 @@
-<div align="center">
-<h2>
-Problématique et contexte
-</h2>
-</div>
 
+## Problématique et contexte
 
 La problématique et le contexte demeurent inchangés par rapport au document initial, le besoin de développement de solutions logicielles permettant une meilleure compréhension de l’impact de divers facteurs sur la circulation routière persiste. 
 
