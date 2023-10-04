@@ -9,9 +9,10 @@ La problématique et le contexte demeurent inchangés par rapport au document in
 
 ### Scrum - Agile
 
-_voir les détails dans le tableau Kanban_
+_cette section réfère à notre tableau KanBan ainsi que notre backlog_
 
-[KanBan](https://github.com/orgs/Monitoring-Mtl/projects/1/views/1)
+* [KanBan](https://github.com/orgs/Monitoring-Mtl/projects/1/views/1)
+* [Backlog](https://github.com/orgs/Monitoring-Mtl/projects/1/views/2)
 
 ## Sommaires des travaux réalisés et recommandations
 
