@@ -3,7 +3,7 @@
 
 La problématique et le contexte demeurent inchangés par rapport au document initial, le besoin de développement de solutions logicielles permettant une meilleure compréhension de l’impact de divers facteurs sur la circulation routière persiste. 
 
-**Objectifs du projet**
+## Objectifs du projet
 
 Pour des informations détaillés des objectifs du projet ainsi que des informations sur la structure de se dernier, voir 👍 
 
