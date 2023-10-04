@@ -1,7 +1,7 @@
 
 ## Problématique et contexte
 
-Dans le cadre de cette première itération, 
+La problématique et le contexte demeurent inchangés par rapport au document initial, le besoin de développement de solutions logicielles permettant une meilleure compréhension de l’impact de divers facteurs sur la circulation routière persiste. 
 
 ## Objectifs du projet
 
