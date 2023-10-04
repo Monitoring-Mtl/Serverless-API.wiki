@@ -7,6 +7,12 @@ La problématique et le contexte demeurent inchangés par rapport au document in
 
 ## Méthodologie
 
+### Scrum - Agile
+
+_voir les détails dans le tableau Kanban_
+
+[KanBan](https://github.com/orgs/Monitoring-Mtl/projects/1/views/1)
+
 ## Sommaires des travaux réalisés et recommandations
 
 1. Sommaire des travaux réalisés
