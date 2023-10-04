@@ -17,6 +17,8 @@ _cette section réfère à notre tableau KanBan ainsi que notre backlog_
 ## Sommaires des travaux réalisés et recommandations
 
 1. Sommaire des travaux réalisés
+* [Milestone 1](https://github.com/Monitoring-Mtl/Serverless-API/milestone/1)
+
 2. Recommandations
 
 ## Livrables et planifications
