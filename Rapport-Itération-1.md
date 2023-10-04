@@ -1,6 +1,8 @@
 
 ## Problématique et contexte
 
+Dans le cadre de cette première itération, 
+
 ## Objectifs du projet
 
 ## Méthodologie
