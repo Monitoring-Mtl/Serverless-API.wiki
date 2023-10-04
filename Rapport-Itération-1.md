@@ -5,6 +5,10 @@ La problématique et le contexte demeurent inchangés par rapport au document in
 
 ## Objectifs du projet
 
+Pour des informations détaillés des objectifs du projet ainsi que des informations sur la structure de se dernier, voir 👍 
+
+* [ReadMe](https://github.com/Monitoring-Mtl/Serverless-API#readme)
+
 ## Méthodologie
 
 ### Scrum - Agile
