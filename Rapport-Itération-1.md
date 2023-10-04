@@ -1,64 +1,70 @@
-## Problématique et contexte
+---
+# Problématique et Contexte
 
 La problématique et le contexte demeurent inchangés par rapport au document initial. Le besoin de développer des solutions logicielles permettant une meilleure compréhension de l'impact de divers facteurs sur la circulation routière persiste.
 
-## Objectifs du projet
+## Objectifs du Projet
 
 Pour des informations détaillées sur les objectifs du projet ainsi que des informations sur sa structure, consultez :
 
-* 📜 [ReadMe](https://github.com/Monitoring-Mtl/Serverless-API#readme)
+- 📜 [ReadMe](https://github.com/Monitoring-Mtl/Serverless-API#readme)
 
 ## Méthodologie
 
 ### Scrum - Agile
 
-_Cette section fait référence à notre tableau Kanban ainsi qu'à notre backlog._
+Cette section fait référence à notre tableau Kanban ainsi qu'à notre backlog.
 
-* 📋 [Kanban](https://github.com/orgs/Monitoring-Mtl/projects/1/views/1)
-* 📖 [Backlog](https://github.com/orgs/Monitoring-Mtl/projects/1/views/2)
+- 📋 [Kanban](https://github.com/orgs/Monitoring-Mtl/projects/1/views/1)
+- 📖 [Backlog](https://github.com/orgs/Monitoring-Mtl/projects/1/views/2)
 
 ### Sprints
 
-_Pour voir les dates des échéances prévues pour les sprints, consultez_
+Pour voir les dates des échéances prévues pour les sprints, consultez :
 
-* 📍 [Milestones](https://github.com/Monitoring-Mtl/Serverless-API/milestones)
+- 📍 [Milestones](https://github.com/Monitoring-Mtl/Serverless-API/milestones)
 
 ### Techniques et Outils
 
-_Pour les détails concernant les technologies et les outils utilisés par le projet, consultez_
+Pour les détails concernant les technologies et les outils utilisés par le projet, consultez :
 
-* 🧰 [Les Outils](https://github.com/Monitoring-Mtl/Serverless-API#construit-avec)
+- 🧰 [Les Outils](https://github.com/Monitoring-Mtl/Serverless-API#construit-avec)
 
-## Résumé des travaux réalisés et recommandations
+## Résumé des Travaux Réalisés et Recommandations
 
-### Résumé des travaux réalisés
-* ⏰ [Milestone 1](https://github.com/Monitoring-Mtl/Serverless-API/milestone/1?closed=1)
+### Résumé des Travaux Réalisés
+
+- ⏰ [Milestone 1](https://github.com/Monitoring-Mtl/Serverless-API/milestone/1?closed=1)
 
 ### Recommandations
-_Pour les recommandations, consultez la liste suivante_
-- [Ajout du Middleware Gestion des erreurs](https://github.com/orgs/Monitoring-Mtl/projects/1/views/2?pane=issue&itemId=40500764)
-- [Ajout de tests unitaires](https://github.com/orgs/Monitoring-Mtl/projects/1/views/2?pane=issue&itemId=40404084)
-- [Ajout des tests dans le pipeline](https://github.com/orgs/Monitoring-Mtl/projects/1/views/2?pane=issue&itemId=40527344)
-- [Ajout du caching dans le pipeline](https://github.com/orgs/Monitoring-Mtl/projects/1/views/2?pane=issue&itemId=40527242)
 
-## Livrables et planifications
+Pour les recommandations, consultez la liste suivante :
 
-_Voici la liste des livrables prévus et ce qui a été complété à ce jour_
+- [Ajout du Middleware Gestion des Erreurs](https://github.com/orgs/Monitoring-Mtl/projects/1/views/2?pane=issue&itemId=40500764)
+- [Ajout de Tests Unitaires](https://github.com/orgs/Monitoring-Mtl/projects/1/views/2?pane=issue&itemId=40404084)
+- [Ajout des Tests dans le Pipeline](https://github.com/orgs/Monitoring-Mtl/projects/1/views/2?pane=issue&itemId=40527344)
+- [Ajout du Caching dans le Pipeline](https://github.com/orgs/Monitoring-Mtl/projects/1/views/2?pane=issue&itemId=40527242)
 
-- [x] Plan de projet
-- [ ] Rapport final
-- [x] Code source
+## Livrables et Planifications
+
+Voici la liste des livrables prévus et ce qui a été complété à ce jour :
+
+- [x] Plan de Projet
+- [ ] Rapport Final
+- [x] Code Source
 - [x] Kanban
 - [x] Readme.md
-- [x] Fichier de configuration
+- [x] Fichier de Configuration
 - [ ] OpenAPI / Swagger
 
 ## Risques
 
 Les risques à cette étape demeurent inchangés. Nous continuons d'évaluer toutes les options possibles et de prendre les bonnes décisions quant au choix de framework que nous décidons d'utiliser.
 
-## Références consultées
+## Références Consultées
 
 - ChatGPT
 - Documentation AWS
 - Mathieu Dupuis
+
+---
