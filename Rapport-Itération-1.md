@@ -39,7 +39,14 @@ _pour les détails concernants les technlogies et les outils utilisés par le pr
 
 ## Livrables et planifications
 
-Voici la liste des artéfacts : 
+- [x] Plan de projet
+- [ ] Rapport final
+- [x] Code Source
+- [x] KanBan
+- [x] Readme.md
+- [x] Fichier de configuration
+- [ ] OpenAPI / Swagger
+
 
 ## Risques
 
