@@ -24,6 +24,12 @@ _pour voir les dates des échéances prévues pour les sprints, voir_
 
 * [Milestones](https://github.com/Monitoring-Mtl/Serverless-API/milestones)
 
+### Techniques et Outils 
+
+_pour les détails concernants les technlogies et les outils utilisés par le projet, voir_
+
+* [Les Outils](https://github.com/Monitoring-Mtl/Serverless-API#construit-avec)
+
 ## Sommaires des travaux réalisés et recommandations
 
 1. Sommaire des travaux réalisés
