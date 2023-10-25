@@ -60,13 +60,14 @@ Voici la liste des livrables prévus et ce qui a été complété à ce jour :
 
 ## Risques
 
-Effectuer de mauvais choix dans la mise en place de la structure des données et des choix technologiques. 
-Effectuer de mauvais choix dans le language utilisé pour les microServices Serverless (Python). 
+- Effectuer de mauvais choix dans la mise en place de la structure des données et des choix technologiques. 
+- Effectuer de mauvais choix dans le language utilisé pour les microServices Serverless (Python). 
 
 ## Références Consultées
 
 - ChatGPT
 - Documentation AWS
 - Mathieu Dupuis
+- Sites de références
 
 ---
