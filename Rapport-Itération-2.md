@@ -41,6 +41,7 @@ Pour les détails concernant les technologies et les outils utilisés par le pro
 Pour les recommandations, consultez la liste suivante :
 
 - [Ajout du Middleware Gestion des Erreurs](https://github.com/orgs/Monitoring-Mtl/projects/1/views/2?pane=issue&itemId=40500764)
+- [Ajout Middleware de securite - OAuth](https://github.com/Monitoring-Mtl/Serverless-API/issues/80)
 
 ## Livrables et Planifications
 
