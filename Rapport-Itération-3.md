@@ -55,7 +55,8 @@ Voici la liste des livrables prévus et ce qui a été complété à ce jour :
 - [x] Fichier de Configuration
 - [x] OpenAPI / Swagger
 - [x] Mise en place des structures des données sur AWS
-- [ ] Compléter des microServices Serverless
+- [ ] Compléter les microServices Serverless
+- [ ] Compléter le déploiement automatique pour les microServices Python
 - [ ] Automatisation des déploiements des microServices
 - [ ] Documentation Wiki
 
