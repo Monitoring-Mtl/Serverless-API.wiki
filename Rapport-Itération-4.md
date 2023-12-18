@@ -1,7 +1,7 @@
 ---
 # Problématique et Contexte
 
-La problématique pour cette itération à d'abord été de cibler comment gérer les données pour les cas d'utilisations demandés 
+La problématique pour cette itération à été de réussir à livrer des endpoints pour les analyses pour que le front-end puisse progresser
 
 ## Objectifs du Projet
 
@@ -43,12 +43,14 @@ Pour les recommandations, consultez la liste suivante :
 - [Ajout du Middleware Gestion des Erreurs](https://github.com/orgs/Monitoring-Mtl/projects/1/views/2?pane=issue&itemId=40500764)
 - [Ajout Middleware de securite - OAuth](https://github.com/Monitoring-Mtl/Serverless-API/issues/80)
 
+Il y aurait aussi des recommandations quand à la structure et l'efficacité du stockage des informations et du traitement dans le projet [PyTransit](https://github.com/Monitoring-Mtl/PyTransit-MicroServices)
+
 ## Livrables et Planifications
 
 Voici la liste des livrables prévus et ce qui a été complété à ce jour :
 
 - [x] Plan de Projet
-- [ ] Rapport Final
+- [x] Rapport Final
 - [x] Code Source
 - [x] Kanban
 - [x] Readme.md
